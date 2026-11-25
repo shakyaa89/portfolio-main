@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --paper: #fafaf9;
+  --ink: #1c1c1c;
+  --muted: #76767a;
+  --line: #e4e4e1;
+  --selection: #1c1c1c;
+  --selection-ink: #fafaf9;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #111315;
+  --ink: #f4f4f5;
+  --muted: #a1a1aa;
+  --line: #2b2e33;
+  --selection: #f4f4f5;
+  --selection-ink: #111315;
+}
+
+body {
+  @apply bg-paper text-ink font-sans antialiased;
+  line-height: 1.65;
+}
+
+body,
+body * {
+  transition: color 300ms ease, background-color 300ms ease, border-color 300ms ease,
+    text-decoration-color 300ms ease, fill 300ms ease, stroke 300ms ease;
+}
+
+::selection { background: var(--selection); color: var(--selection-ink); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
+.link { @apply underline decoration-line underline-offset-4 transition-colors hover:decoration-ink; text-decoration-thickness: 1px; }
+
+.theme-toggle {
+  @apply inline-flex h-9 w-9 items-center justify-center rounded-full border border-line text-ink;
+  transition: color 300ms ease, background-color 300ms ease, border-color 300ms ease,
+    transform 300ms ease;
+}
+
+.theme-toggle:hover { @apply bg-line; transform: rotate(12deg); }
+.theme-toggle .sun-icon { display: none; }
+html[data-theme="dark"] .theme-toggle .moon-icon { display: none; }
+html[data-theme="dark"] .theme-toggle .sun-icon { display: block; }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
