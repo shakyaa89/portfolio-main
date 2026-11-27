@@ -13,7 +13,7 @@ export const projects: Project[] = [
     name: "FixLink",
     description:
       "A service marketplace connecting customers with local service providers. Covers service requests, provider offers, messaging, reviews, and administration, with an Expo-based mobile app alongside the web client.",
-    tech: ["MongoDB", "Express.js", "React", "Node.js", "Expo"],
+    tech: ["MongoDB", "Express.js", "React", "Node.js", "Expo", "React Native"],
     github: `${site.github}/fixlink`,
   },
   {

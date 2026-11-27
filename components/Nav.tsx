@@ -6,7 +6,7 @@ export default function Nav() {
   return (
     <header className="border-b border-line">
       <nav aria-label="Primary" className="mx-auto flex h-14 max-w-6xl items-center justify-between px-6">
-        <a href="#main" className="text-sm font-semibold tracking-tight">{site.name}</a>
+        <a href="#main" className="text-sm font-semibold tracking-tight">SS.</a>
         <ul className="flex items-center gap-5 text-sm text-muted sm:gap-7">
           <li>
             <a className="transition-colors hover:text-ink" href={site.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">

@@ -64,7 +64,7 @@ export default function Home() {
                       </p>
                     </div>
                     <p className="mt-1 text-sm text-muted">{p.description}</p>
-                    <p className="mt-1 text-xs">{p.tech.join(", ")}</p>
+                    <p className="mt-1 text-xs">{p.tech.join(" • ")}</p>
                   </article>
                 </li>
               ))}
@@ -90,7 +90,7 @@ export default function Home() {
               {skills.map((s) => (
                 <div key={s.category} className="grid grid-cols-[6rem_1fr] gap-4">
                   <dt className="text-muted">{s.category}</dt>
-                  <dd>{s.items.join(", ")}</dd>
+                  <dd>{s.items.join(" • ")}</dd>
                 </div>
               ))}
             </dl>

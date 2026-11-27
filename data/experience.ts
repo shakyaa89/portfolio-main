@@ -22,7 +22,7 @@ export const experience: Entry[] = [
 ];
 
 export const education: Entry[] = [
-  { period: "Aug 2023 – Jun 2026", title: "BSc (Hons) Computing", organisation: "Islington College", location: "Kamalpokhari, Kathmandu" },
+  { period: "2023 – 2026", title: "BSc (Hons) Computing", organisation: "Islington College", location: "Kamalpokhari, Kathmandu" },
   { period: "2020 – 2022", title: "A-Level", organisation: "Global College International", location: "Mid Baneshwor, Kathmandu" },
   { period: "2020", title: "SEE", organisation: "Shuvatara School", location: "Lamatar, Kathmandu" },
 ];
