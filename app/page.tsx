@@ -1,10 +1,9 @@
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import Projects from "@/components/Projects";
 import { site } from "@/data/site";
 import { skills } from "@/data/skills";
-import { projects } from "@/data/projects";
 import { experience, education } from "@/data/experience";
-import { ExternalLink, Github } from "lucide-react";
 
 const h2 = "mb-3 text-sm font-medium text-muted";
 
@@ -43,33 +42,7 @@ export default function Home() {
 
         {/* Right: work */}
         <div className="flex flex-col justify-center gap-6 lg:border-l lg:border-line lg:pl-12">
-          <section aria-labelledby="projects">
-            <h2 id="projects" className={h2}>Projects</h2>
-            <ol className="divide-y divide-line">
-              {projects.map((p, i) => (
-                <li key={p.name} className="group grid grid-cols-[1.5rem_1fr] gap-2 py-3 first:pt-0">
-                  <span className="text-sm tabular-nums text-muted">{i + 1}</span>
-                  <article>
-                    <div className="flex items-baseline justify-between gap-4">
-                      <h3 className="text-lg font-medium tracking-tight transition-transform duration-200 group-hover:translate-x-1 motion-reduce:transition-none motion-reduce:group-hover:translate-x-0">{p.name}</h3>
-                      <p className="flex shrink-0 items-center gap-4 text-sm">
-                        <a className="link inline-flex items-center" href={p.github} target="_blank" rel="noopener noreferrer" aria-label={`GitHub for ${p.name}`} title={`GitHub for ${p.name}`}>
-                          <Github size={16} aria-hidden="true" />
-                        </a>
-                        {p.live && (
-                          <a className="link inline-flex items-center" href={p.live} target="_blank" rel="noopener noreferrer" aria-label={`Live demo of ${p.name}`} title={`Live demo of ${p.name}`}>
-                            <ExternalLink size={16} aria-hidden="true" />
-                          </a>
-                        )}
-                      </p>
-                    </div>
-                    <p className="mt-1 text-sm text-muted">{p.description}</p>
-                    <p className="mt-1 text-xs">{p.tech.join(" • ")}</p>
-                  </article>
-                </li>
-              ))}
-            </ol>
-          </section>
+          <Projects />
 
           <section aria-labelledby="exp" className="border-t border-line pt-5">
             <h2 id="exp" className={h2}>Experience</h2>
