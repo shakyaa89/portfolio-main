@@ -1,6 +1,7 @@
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Projects from "@/components/Projects";
+import PageReveal from "@/components/PageReveal";
 import { site } from "@/data/site";
 import { skills } from "@/data/skills";
 import { experience, education } from "@/data/experience";
@@ -10,10 +11,12 @@ const h2 = "mb-3 text-sm font-medium text-muted";
 export default function Home() {
   return (
     <div className="flex min-h-dvh flex-col">
-      <Nav />
+      <PageReveal delay={0} duration={0.24}>
+        <Nav />
+      </PageReveal>
       <main id="main" className="mx-auto grid w-full max-w-6xl flex-1 content-center gap-10 px-6 py-8 lg:grid-cols-[5fr_6fr] lg:gap-16">
         {/* Left: introduction */}
-        <div className="flex flex-col justify-center">
+        <PageReveal className="flex flex-col justify-center" delay={0.05} duration={0.28}>
           <p className="text-sm text-muted">{site.role}</p>
           <h1 className="mt-2 text-[clamp(2.75rem,9vh,5.5rem)] font-semibold leading-[0.98] tracking-[-0.04em]">
             {site.name}
@@ -38,10 +41,10 @@ export default function Home() {
             <p className="max-w-[52ch] text-sm text-muted">{site.availability}</p>
             <p className="mt-2"><a className="link" href={`mailto:${site.email}`}>{site.email}</a></p>
           </section>
-        </div>
+        </PageReveal>
 
         {/* Right: work */}
-        <div className="flex flex-col justify-center gap-6 lg:border-l lg:border-line lg:pl-12">
+        <PageReveal className="flex flex-col justify-center gap-6 lg:border-l lg:border-line lg:pl-12" delay={0.05} duration={0.28}>
           <Projects />
 
           <section aria-labelledby="exp" className="border-t border-line pt-5">
@@ -68,9 +71,11 @@ export default function Home() {
               ))}
             </dl>
           </section>
-        </div>
+        </PageReveal>
       </main>
-      <Footer />
+      <PageReveal delay={0.16} duration={0.24}>
+        <Footer />
+      </PageReveal>
     </div>
   );
 }

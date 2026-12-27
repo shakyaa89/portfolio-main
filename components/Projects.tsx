@@ -82,7 +82,7 @@ export default function Projects() {
         onClick={(event) => {
           if (event.target === event.currentTarget) dialogRef.current?.close();
         }}
-        className="fixed inset-0 m-auto max-h-[85dvh] w-[calc(100%-2rem)] max-w-3xl overflow-hidden border border-line bg-paper p-0 text-ink shadow-2xl backdrop:bg-black/50"
+        className="projects-dialog fixed inset-0 m-auto max-h-[85dvh] w-[calc(100%-2rem)] max-w-3xl overflow-hidden border border-line bg-paper p-0 text-ink shadow-2xl backdrop:bg-black/50"
       >
         <div className="flex max-h-[85dvh] flex-col">
           <header className="flex items-center justify-between gap-4 border-b border-line px-5 py-4 sm:px-7">
