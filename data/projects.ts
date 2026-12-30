@@ -18,6 +18,7 @@ export const projects: Project[] = [
       "AI-powered marketplace built with MERN, React Native, and Socket.IO. Supports role-based access, job and offer management, real-time chat, reviews, provider verification, dispute handling, and an admin dashboard.",
     tech: ["MongoDB", "Express.js", "React.js", "Node.js", "React Native", "Socket.IO", "JWT", "Cloudinary"],
     github: `${site.github}/fixlink`,
+    link: "https://fix-link.netlify.app",
   },
   {
     title: "Vehicle Inventory Management System",

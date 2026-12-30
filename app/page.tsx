@@ -60,13 +60,39 @@ export default function Home() {
             ))}
           </section>
 
-          <section aria-labelledby="skills" className="border-t border-line pt-5">
+          <section aria-labelledby="skills" className="select-none border-t border-line pt-5">
             <h2 id="skills" className={h2}>Skills</h2>
             <dl className="space-y-1 text-sm">
               {skills.map((s) => (
                 <div key={s.category} className="grid grid-cols-[6rem_1fr] gap-4">
                   <dt className="text-muted">{s.category}</dt>
-                  <dd>{s.items.join(" • ")}</dd>
+                  <dd>
+                    {s.items.map((skill, index) => {
+                      const proficiency = s.proficiency?.[skill];
+                      return (
+                        <span key={skill}>
+                          {index > 0 && <span aria-hidden="true"> • </span>}
+                          {proficiency === undefined ? (
+                            skill
+                          ) : (
+                            <span
+                              tabIndex={0}
+                              aria-label={`${skill}, ${proficiency}% proficiency`}
+                              className="group relative inline-block rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+                            >
+                              {skill}
+                              <span
+                                aria-hidden="true"
+                                className="pointer-events-none absolute bottom-full left-1/2 z-20 mb-1 -translate-x-1/2 whitespace-nowrap rounded border border-line bg-paper px-2 py-0.5 text-xs text-ink opacity-0 shadow-sm transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100"
+                              >
+                                Proficiency: {proficiency}%
+                              </span>
+                            </span>
+                          )}
+                        </span>
+                      );
+                    })}
+                  </dd>
                 </div>
               ))}
             </dl>
