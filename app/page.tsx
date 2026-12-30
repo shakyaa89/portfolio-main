@@ -86,9 +86,21 @@ export default function Home() {
                               {skill}
                               <span
                                 aria-hidden="true"
-                                className="pointer-events-none absolute bottom-full left-1/2 z-20 mb-1 -translate-x-1/2 whitespace-nowrap rounded border border-line bg-paper px-2 py-0.5 text-xs text-ink opacity-0 shadow-sm transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100"
+                                className="pointer-events-none absolute bottom-full left-1/2 z-20 mb-2 flex -translate-x-1/2 flex-col items-center gap-1 rounded bg-[#1c1c1c] px-2 py-2 text-white opacity-0 shadow-sm transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100"
                               >
-                                Proficiency: {proficiency}%
+                                <span className="whitespace-nowrap text-[10px] leading-none pb-1">
+                                  Proficiency
+                                </span>
+                                <span
+                                  className="h-12 w-12 rounded-full p-1"
+                                  style={{
+                                    background: `conic-gradient(#fff ${proficiency}%, rgba(255, 255, 255, 0.25) 0)`,
+                                  }}
+                                >
+                                  <span className="flex h-full w-full items-center justify-center rounded-full bg-[#1c1c1c] text-xs font-medium text-white">
+                                    {proficiency}%
+                                  </span>
+                                </span>
                               </span>
                             </span>
                           )}
