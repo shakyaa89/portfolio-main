@@ -11,12 +11,12 @@ const h2 = "mb-3 text-sm font-medium text-muted";
 export default function Home() {
   return (
     <div className="flex min-h-dvh flex-col">
-      <PageReveal delay={0} duration={0.24}>
+      <PageReveal delay={0} duration={0.46} direction="top">
         <Nav />
       </PageReveal>
       <main id="main" className="mx-auto grid w-full max-w-6xl flex-1 content-center gap-10 px-6 py-8 lg:grid-cols-[5fr_6fr] lg:gap-16">
         {/* Left: introduction */}
-        <PageReveal className="flex flex-col justify-center" delay={0.05} duration={0.28}>
+        <PageReveal className="flex flex-col justify-center" delay={0.05} duration={0.52} direction="left">
           <p className="text-sm text-muted">{site.role}</p>
           <h1 className="mt-2 text-[clamp(2.75rem,9vh,5.5rem)] font-semibold leading-[0.98] tracking-[-0.04em]">
             {site.name}
@@ -44,7 +44,7 @@ export default function Home() {
         </PageReveal>
 
         {/* Right: work */}
-        <PageReveal className="flex flex-col justify-center gap-6 lg:border-l lg:border-line lg:pl-12" delay={0.05} duration={0.28}>
+        <PageReveal className="flex flex-col justify-center gap-6 lg:border-l lg:border-line lg:pl-12" delay={0.05} duration={0.52} direction="right">
           <Projects />
 
           <section aria-labelledby="exp" className="border-t border-line pt-5">
@@ -73,7 +73,7 @@ export default function Home() {
           </section>
         </PageReveal>
       </main>
-      <PageReveal delay={0.16} duration={0.24}>
+      <PageReveal delay={0.16} duration={0.46} direction="bottom">
         <Footer />
       </PageReveal>
     </div>
