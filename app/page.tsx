@@ -61,7 +61,10 @@ export default function Home() {
           </section>
 
           <section aria-labelledby="skills" className="select-none border-t border-line pt-5">
-            <h2 id="skills" className={h2}>Skills</h2>
+            <div className="mb-3 flex items-center justify-between gap-4">
+              <h2 id="skills" className={h2}>Skills</h2>
+              <h2 id="skills" className={h2}>Currently exploring: NestJS</h2>
+            </div>
             <dl className="space-y-1 text-sm">
               {skills.map((s) => (
                 <div key={s.category} className="grid grid-cols-[6rem_1fr] gap-4">
