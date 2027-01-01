@@ -13,6 +13,7 @@ export default function ThemeToggle() {
   return (
     <button
       type="button"
+      data-magnetic
       className="theme-toggle"
       onClick={toggleTheme}
       aria-label="Toggle color theme"

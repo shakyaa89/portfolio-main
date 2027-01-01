@@ -18,6 +18,7 @@ function ProjectList({ items, compact = false }: { items: Project[]; compact?: b
               <p className="flex shrink-0 items-center gap-4 text-sm">
                 {project.github && (
                   <a
+                    data-magnetic
                     className="link inline-flex items-center"
                     href={project.github}
                     target="_blank"
@@ -30,6 +31,7 @@ function ProjectList({ items, compact = false }: { items: Project[]; compact?: b
                 )}
                 {project.link && (
                   <a
+                    data-magnetic
                     className="link inline-flex items-center"
                     href={project.link}
                     target="_blank"
@@ -64,6 +66,7 @@ export default function Projects() {
         {projects.length > previewProjects.length && (
           <button
             type="button"
+            data-magnetic
             className="link text-sm"
             aria-haspopup="dialog"
             aria-controls="all-projects"
@@ -89,6 +92,7 @@ export default function Projects() {
             <h2 id="all-projects-title" className="text-lg font-medium">All projects</h2>
             <button
               type="button"
+              data-magnetic
               className="theme-toggle shrink-0"
               aria-label="Close projects dialog"
               onClick={() => dialogRef.current?.close()}

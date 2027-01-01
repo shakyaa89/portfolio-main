@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Geist } from "next/font/google";
 import "./globals.css";
 import { site } from "@/data/site";
+import { MagneticCursor } from "@/components/ui/magnetic-cursor";
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-geist", display: "swap" });
 
@@ -37,7 +38,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-30 focus:bg-ink focus:px-3 focus:py-2 focus:text-paper">
           Skip to content
         </a>
-        {children}
+        <MagneticCursor magneticFactor={0.55} cursorSize={28}>
+          {children}
+        </MagneticCursor>
       </body>
     </html>
   );

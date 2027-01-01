@@ -39,7 +39,7 @@ export default function Home() {
           <section aria-labelledby="contact" className="mt-6 border-t border-line pt-4">
             <h2 id="contact" className={h2}>Contact</h2>
             <p className="max-w-[52ch] text-sm text-muted">{site.availability}</p>
-            <p className="mt-2"><a className="link" href={`mailto:${site.email}`}>{site.email}</a></p>
+            <p className="mt-2"><a data-magnetic className="link" href={`mailto:${site.email}`}>{site.email}</a></p>
           </section>
         </PageReveal>
 
